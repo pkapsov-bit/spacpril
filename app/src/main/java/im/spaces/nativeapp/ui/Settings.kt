@@ -20,7 +20,7 @@ fun SettingsScreen(onBack: () -> Unit) {
         Text("Адрес сайта (зеркало)", style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(16.dp, 12.dp))
         SpacesApi.HOSTS.forEach { h ->
             Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                RadioButton(selected = host == h, onClick = { host = h; SpacesApi.setHost(h) })
+                RadioButton(selected = host == h, onClick = { host = h; SpacesApi.changeHost(h) })
                 Text(h)
             }
         }

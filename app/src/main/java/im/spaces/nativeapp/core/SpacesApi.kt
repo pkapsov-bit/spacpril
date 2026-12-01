@@ -106,7 +106,7 @@ object SpacesApi {
             }.build()
     }
 
-    fun setHost(h: String) { host = h; prefs.edit().putString("host", h).apply() }
+    fun changeHost(h: String) { host = h; prefs.edit().putString("host", h).apply() }
     fun clearSession() = jar.clear()
 
     private const val WEB_UA = "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"
